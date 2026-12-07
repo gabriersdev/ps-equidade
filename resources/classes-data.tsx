@@ -35,7 +35,7 @@ export function formatDescription(text: string): React.ReactNode {
 export const rawClasses = [
   {
     id: "oficina-hibrida-9",
-    title: "Oficina de Cybersegurança (METIS) + Lego/Robótica",
+    title: "Oficina de Cybersegurança + Robótica LEGO",
     description: "Nesta aula, os alunos foram apresentados ao projeto METIS – Mulheres em Ciências Exatas e participaram de uma atividade dinâmica, na qual foram desafiados a identificar golpes e situações de risco presentes no cotidiano. Após a oficina, os alunos deram continuidade às atividades com a programação dos robôs LEGO. A seguir, são apresentados os roteiros das missões 1, 2 e 3, acompanhados da explicação sobre o contexto de cada situação, como identificar o golpe e a resolução de cada uma das missões, além de cartilhas sobre Segurança Digital produzidas pelo NIC.br.",
     contents: [
       {
@@ -73,7 +73,7 @@ export const rawClasses = [
   },
   {
     id: "robotica-aula-extra",
-    title: "Aula Extra - Lego/Robótica",
+    title: "Aula Extra - Robótica LEGO",
     description: "Nesta aula, os alunos usaram a criatividade e imaginação para montar os robôs LEGO.",
     contents: [
       {
